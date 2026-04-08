@@ -1,0 +1,74 @@
+/* =======================
+   GLOBAL BASE STYLES
+   Government Portal Feel
+   ======================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Default text */
+p {
+  line-height: 1.6;
+  margin: 6px 0;
+}
+
+/* Headings */
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Inputs */
+input,
+select {
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #cfd8dc;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1565c0;
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.1);
+}
+
+/* Buttons */
+button {
+  border-radius: 6px;
+  border: none;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Code blocks (still useful for logs) */
+code {
+  font-family: Consolas, Menlo, Monaco, "Courier New", monospace;
+  background: #eeeeee;
+  padding: 2px 6px;
+  border-radius: 4px;
+}

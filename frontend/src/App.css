@@ -1,0 +1,101 @@
+/* =======================
+   GLOBAL APP STYLES
+   Government Dashboard Look
+   ======================= */
+
+.App {
+  min-height: 100vh;
+  background-color: #f4f6f9; /* light government grey */
+}
+
+/* Remove CRA demo logo animation usage */
+.App-logo {
+  display: none;
+}
+
+/* Header is no longer full-screen */
+.App-header {
+  background-color: #ffffff;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #1f2937;
+}
+
+/* Links – subtle, professional */
+.App-link {
+  color: #1565c0;
+  text-decoration: none;
+}
+
+.App-link:hover {
+  text-decoration: underline;
+}
+
+/* Utility classes you can reuse later */
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Buttons – Govt style */
+button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+button:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+/* Tables (for future dashboards) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #e3f2fd;
+  text-align: left;
+  padding: 10px;
+  font-weight: 600;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Risk badges (optional global use) */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.badge-normal {
+  background-color: #2e7d32;
+}
+
+.badge-watch {
+  background-color: #f9a825;
+}
+
+.badge-high {
+  background-color: #ef6c00;
+}
+
+.badge-emergency {
+  background-color: #c62828;
+}
